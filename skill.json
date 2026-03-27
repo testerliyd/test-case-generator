@@ -1,0 +1,32 @@
+{
+  "name": "test-case-generator",
+  "description": "从软件需求文档中精准提炼测试点并设计测试用例，支持输出 Excel/禅道格式。使用场景：(1) 处理含图片 + 文字的需求文档（PDF/Word/截图），(2) 识别流程图/UI 截图/状态图/表格中的测试信息，(3) 将需求文档转化为结构化测试点，(4) 设计覆盖正常/边界/异常场景的测试用例，(5) 输出 Excel 格式（禅道导入）",
+  "version": "2.0.0",
+  "author": "User",
+  "created_at": "2026-03-16",
+  "trigger_phrases": [
+    "生成测试用例",
+    "设计测试点",
+    "测试用例",
+    "测试点",
+    "禅道",
+    "从需求文档",
+    "测试覆盖",
+    "写测试"
+  ],
+  "input_format": {
+    "supported_formats": ["pdf", "docx", "md", "png", "jpg", "txt"],
+    "output_formats": ["markdown", "excel"]
+  },
+  "capabilities": [
+    "处理含图片 + 文字的需求文档（PDF/Word/截图）",
+    "识别流程图/UI 截图/状态图/表格中的测试信息",
+    "将需求文档转化为结构化测试点",
+    "设计覆盖正常/边界/异常场景的测试用例",
+    "输出 Excel 格式（禅道导入）"
+  ],
+  "scripts": {
+    "analyze_document": "scripts/analyze_document.py",
+    "generate_excel": "scripts/generate_excel.py"
+  }
+}
